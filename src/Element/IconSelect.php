@@ -92,7 +92,7 @@ final class IconSelect extends FormElementBase {
       '#default_value' => $defaultValue,
     ];
     $element['icon'] = [
-      '#prefix' => '<div class="neo-icon-element flex items-center text-base">',
+      '#prefix' => '<div class="neo-icon-element flex items-center text-neutral">',
       '#suffix' => '</div>',
     ];
     $element['icon']['preview'] = [

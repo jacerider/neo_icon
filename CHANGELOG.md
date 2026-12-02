@@ -1,5 +1,11 @@
 # Changelog
 
+## Uses neo_color 2.0's `neutral` palette
+
+The icon browser and the icon select element use `neutral-*` utilities in place of `base-*`.
+Bare `text-base` beside `text-xs` was the colour, so it is `text-neutral`; the icon select's
+wrapper keeps the colour it has always rendered. Needs neo_color 2.0.
+
 ## Re-uploaded packages keep the library's font names
 
 **Re-uploading a classic IcoMoon package now renames it to the library's

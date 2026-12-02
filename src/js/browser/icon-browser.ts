@@ -243,7 +243,7 @@ class NeoIconBrowser {
     icons.forEach(icon => {
       const item = this.showInfo ? document.createElement('div') : document.createElement('a');
       const itemIcon = this.showInfo ? document.createElement('a') : document.createElement('div');
-      itemIcon.classList.add('neo-icon-browser--icon', 'flex', 'flex-col', 'items-center', 'justify-center', 'rounded', 'h-20', 'text-4xl', 'bg-base-200', 'border', 'border-base-300', 'text-base-200-content', 'w-full', 'overflow-hidden');
+      itemIcon.classList.add('neo-icon-browser--icon', 'flex', 'flex-col', 'items-center', 'justify-center', 'rounded', 'h-20', 'text-4xl', 'bg-neutral-200', 'border', 'border-neutral-300', 'text-neutral-200-content', 'w-full', 'overflow-hidden');
       itemIcon.innerHTML = icon.render;
       item.appendChild(itemIcon);
       if (this.showInfo && !this.updateInput && !this.updateIcon && !icon.empty) {
@@ -257,12 +257,12 @@ class NeoIconBrowser {
         });
 
         const itemInfo = document.createElement('div');
-        itemInfo.classList.add('neo-icon-browser--icon-info', 'flex', 'flex-col', 'text-xs', 'text-base-300-content', 'mt-1');
+        itemInfo.classList.add('neo-icon-browser--icon-info', 'flex', 'flex-col', 'text-xs', 'text-neutral-300-content', 'mt-1');
         item.appendChild(itemInfo);
 
         const itemName = document.createElement('a');
         itemName.setAttribute('href', '#');
-        itemName.classList.add('neo-icon-browser--icon-name', 'flex', 'text-base', 'text-xs');
+        itemName.classList.add('neo-icon-browser--icon-name', 'flex', 'text-neutral', 'text-xs');
         itemName.innerHTML = '<div class="mr-1 opacity-60">' + Drupal.t('Name') + ':</div> <div class="text-ellipsis overflow-hidden whitespace-nowrap">' + icon.name + '</div>';
         itemName.classList.add('use-neo-tooltip');
         itemName.setAttribute('data-tippy-content', itemIconContent);
@@ -281,7 +281,7 @@ class NeoIconBrowser {
           const itemHex = document.createElement('a');
           const itemHexContent = 'Copy Hex Value';
           itemHex.setAttribute('href', '#');
-          itemHex.classList.add('neo-icon-browser--icon-hex', 'flex', 'text-base', 'text-xs');
+          itemHex.classList.add('neo-icon-browser--icon-hex', 'flex', 'text-neutral', 'text-xs');
           itemHex.innerHTML = '<div class="mr-1 opacity-60">' + Drupal.t('Hex') + ':</div> ' + icon.hex;
           itemHex.classList.add('use-neo-tooltip');
           itemHex.setAttribute('data-tippy-content', itemHexContent);
@@ -302,7 +302,7 @@ class NeoIconBrowser {
         }
         else if (this.showTitle) {
           const itemTitle = document.createElement('div');
-          itemTitle.classList.add('neo-icon-browser--icon-title', 'text-xs', 'text-base', 'text-center', 'truncate', 'w-full', 'px-2', 'mt-2');
+          itemTitle.classList.add('neo-icon-browser--icon-title', 'text-xs', 'text-neutral', 'text-center', 'truncate', 'w-full', 'px-2', 'mt-2');
           itemTitle.textContent = icon.name;
           itemIcon.appendChild(itemTitle);
         }
@@ -346,9 +346,9 @@ class NeoIconBrowser {
           }
         });
       }
-      item.classList.add('neo-icon-browser--item', 'bg-base-50', 'border', 'border-base-300', 'rounded-lg', 'p-1', 'flex', 'flex-col', 'focus', 'transition-all');
+      item.classList.add('neo-icon-browser--item', 'bg-neutral-50', 'border', 'border-neutral-300', 'rounded-lg', 'p-1', 'flex', 'flex-col', 'focus', 'transition-all');
       if (this.showInfo) {
-        item.classList.add('hover:bg-base-100');
+        item.classList.add('hover:bg-neutral-100');
       }
       else {
         item.classList.add('hover:bg-primary', 'hover:border-primary');
