@@ -19,6 +19,7 @@
   "require": {
     "drupal/core": "^11.3",
     "jacerider/neo_config_file": "^1",
-    "jacerider/neo_modal": "^1"
+    "jacerider/neo_modal": "^1",
+    "jacerider/neo_color": "^2"
   }
 }
